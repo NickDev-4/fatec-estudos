@@ -1,0 +1,15 @@
+C:\Users\nicky\Desktop\FATEC\ALP 1\Lista006\NoitedeTerror\bin\Debug\net9.0\NoitedeTerror.exe
+C:\Users\nicky\Desktop\FATEC\ALP 1\Lista006\NoitedeTerror\bin\Debug\net9.0\NoitedeTerror.deps.json
+C:\Users\nicky\Desktop\FATEC\ALP 1\Lista006\NoitedeTerror\bin\Debug\net9.0\NoitedeTerror.runtimeconfig.json
+C:\Users\nicky\Desktop\FATEC\ALP 1\Lista006\NoitedeTerror\bin\Debug\net9.0\NoitedeTerror.dll
+C:\Users\nicky\Desktop\FATEC\ALP 1\Lista006\NoitedeTerror\bin\Debug\net9.0\NoitedeTerror.pdb
+C:\Users\nicky\Desktop\FATEC\ALP 1\Lista006\NoitedeTerror\obj\Debug\net9.0\NoitedeTerror.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nicky\Desktop\FATEC\ALP 1\Lista006\NoitedeTerror\obj\Debug\net9.0\NoitedeTerror.AssemblyInfoInputs.cache
+C:\Users\nicky\Desktop\FATEC\ALP 1\Lista006\NoitedeTerror\obj\Debug\net9.0\NoitedeTerror.AssemblyInfo.cs
+C:\Users\nicky\Desktop\FATEC\ALP 1\Lista006\NoitedeTerror\obj\Debug\net9.0\NoitedeTerror.csproj.CoreCompileInputs.cache
+C:\Users\nicky\Desktop\FATEC\ALP 1\Lista006\NoitedeTerror\obj\Debug\net9.0\NoitedeTerror.sourcelink.json
+C:\Users\nicky\Desktop\FATEC\ALP 1\Lista006\NoitedeTerror\obj\Debug\net9.0\NoitedeTerror.dll
+C:\Users\nicky\Desktop\FATEC\ALP 1\Lista006\NoitedeTerror\obj\Debug\net9.0\refint\NoitedeTerror.dll
+C:\Users\nicky\Desktop\FATEC\ALP 1\Lista006\NoitedeTerror\obj\Debug\net9.0\NoitedeTerror.pdb
+C:\Users\nicky\Desktop\FATEC\ALP 1\Lista006\NoitedeTerror\obj\Debug\net9.0\NoitedeTerror.genruntimeconfig.cache
+C:\Users\nicky\Desktop\FATEC\ALP 1\Lista006\NoitedeTerror\obj\Debug\net9.0\ref\NoitedeTerror.dll

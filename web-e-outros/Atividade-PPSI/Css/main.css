@@ -1,0 +1,310 @@
+/* Configurações gerais */
+body {
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 0;
+    background-color: #121212; /* Fundo escuro */
+    color: #e0e0e0; /* Texto claro */
+}
+
+h1, h2, h3 {
+    text-align: center;
+    color: #9f9fdd; /* Destaque roxo claro */
+    margin-top: 20px;
+}
+
+p {
+    text-align: center;
+}
+
+a {
+    color: #9f9fdd;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+a:hover {
+    color: #e0e0e0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Menu */
+#menu {
+    list-style-type: none;
+    margin: 0 auto;
+    padding: 10px 90px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #1f1f1f; /* Fundo do menu */
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+}
+
+.menu-item {
+    margin: 0;
+}
+
+.menu-link {
+    display: inline-block;
+    color: #e0e0e0;
+    text-align: center;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.menu-link:hover {
+    background-color: #9f9fdd;
+    color: #121212;
+    transform: scale(1.1);
+}
+
+/* Cards */
+#card_derik, #card_nickolas {
+    display: inline-block;
+    align-items: center;
+    text-align: center;
+    margin: 20px;
+    width: 300px;
+    height: 400px;
+    background-color: #1f1f1f; /* Fundo do card */
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#card_derik:hover, #card_nickolas:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.7);
+    background-color: #9f9fdd;
+    color: #121212;
+}
+
+.img {
+    border-radius: 50%;
+    margin-top: 20px;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 3px solid #9f9fdd;
+}
+
+/* Tabelas */
+.table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #1f1f1f; /* Fundo da tabela */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+}
+
+.table th, .table td {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #333;
+    color: #e0e0e0; /* Texto claro */
+}
+
+.table thead {
+    background-color: #383845;
+    color: #9f9fdd;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #1f1f1f;
+}
+
+.table tbody tr:hover {
+    background-color: #9f9fdd;
+    color: #121212;
+}
+
+/* Listas */
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 600px;
+    background-color: #1f1f1f; /* Fundo escuro */
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+}
+
+ul li {
+    margin: 10px 0;
+    text-align: center;
+}
+
+ul li a {
+    color: #9f9fdd; /* Link roxo claro */
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+ul li a:hover {
+    color: #e0e0e0; /* Texto claro no hover */
+    transform: scale(1.1);
+}
+
+/* Botões */
+.button-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #121212;
+    background-color: #9f9fdd;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #e0e0e0;
+    color: #121212;
+    transform: scale(1.1);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    #menu {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    #card_derik, #card_nickolas {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    .menu-link {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+}
+
+/* Estilo para o card */
+.card {
+    width: 90%;
+    max-width: 700px;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #1f1f1f; /* Fundo escuro */
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+    color: #e0e0e0;
+}
+
+.card h2 {
+    color: #9f9fdd;
+    margin-bottom: 20px;
+}
+
+.card img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 3px solid #9f9fdd;
+    margin-bottom: 20px;
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Estilo para os links sociais */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background-color: #9f9fdd;
+    color: #121212;
+    border-radius: 50%;
+    font-size: 24px;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.social-link:hover {
+    background-color: #e0e0e0;
+    color: #121212;
+    transform: scale(1.1);
+}
+
+/* Estilo para o formulário*/
+
+#container-contatos {
+    text-align: center;
+}
+
+#contatos {
+    p {
+        text-align: left;
+    }
+
+    form {
+        margin: 0 0 30px 0;
+        padding: 25px 80px;
+        display: inline-block;
+        align-items: center;
+        border: 5px solid #e0e0e0;
+        border-radius: 10px;
+        text-align: center;
+    }
+
+    button {
+        margin: 20px;
+        padding: 10px 20px;
+        border-radius: 5px;
+        background-color: #e0e0e0;
+        color: #121212;
+        transition: background-color 0.3s ease, transform 0.3s ease;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    }
+
+    button:hover {
+        background-color: #9f9fdd;
+        color: #121212;
+        transform: scale(1.1);
+    }
+
+    input, textarea {
+        border-radius: 5px;
+    }
+}
+
+#enviar {
+    display: inline-block;
+    align-items: center;
+}
